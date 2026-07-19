@@ -1,0 +1,17 @@
+# Proxmox API token — pool-scoped terraform-svc@pve, never committed.
+.env
+
+# Terraform / Terragrunt working state
+.terraform/
+.terraform.lock.hcl
+.terragrunt-cache/
+*.tfstate
+*.tfstate.*
+*.tfplan
+
+# Fetched cluster credentials
+kubeconfig
+kubeconfig.*
+
+# macOS
+.DS_Store
